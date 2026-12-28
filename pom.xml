@@ -5,7 +5,7 @@
     <parent>
         <groupId>io.airlift</groupId>
         <artifactId>airbase</artifactId>
-        <version>418</version>
+        <version>435</version>
     </parent>
 
     <artifactId>trino-jtopen</artifactId>
@@ -34,10 +34,10 @@
 
         <dep.trino.version>484</dep.trino.version>
 
-        <dep.airlift.version>451</dep.airlift.version>
+        <dep.airlift.version>467</dep.airlift.version>
 
-        <dep.jt400.version>21.0.6</dep.jt400.version>
-        <dep.jdbi.version>3.55.0</dep.jdbi.version>
+        <dep.jt400.version>21.0.7</dep.jt400.version>
+        <dep.jdbi.version>3.56.0</dep.jdbi.version>
 
         <project.scm.id>github</project.scm.id>
     </properties>
@@ -254,7 +254,7 @@
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-wrapper-plugin</artifactId>
-                <version>3.3.4</version>
+                <version>3.4.0</version>
             </plugin>
 
             <plugin>
